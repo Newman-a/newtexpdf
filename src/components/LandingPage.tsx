@@ -131,14 +131,15 @@ export const LandingPage: React.FC<LandingPageProps> = ({
         </div>
       </header>
 
+      <main className="flex-1">
       {/* Hero Section */}
       <section className="relative overflow-hidden pt-12 pb-14 px-4 sm:px-6 max-w-5xl mx-auto text-center">
         <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-5 leading-tight">
-          El entorno <span className="text-emerald-600 dark:text-emerald-400">LaTeX profesional</span> para tus actividades universitarias
+          NewTeX PDF: <span className="text-emerald-600 dark:text-emerald-400">Conversor de LaTeX a PDF Online</span>
         </h1>
 
         <p className="text-base sm:text-lg text-slate-600 dark:text-zinc-400 max-w-3xl mx-auto mb-8 leading-relaxed">
-          Diseña, edita y compila documentos científicos directamente en tu navegador sin instalaciones.
+          Diseña, edita y compila código LaTeX (.tex) a documentos PDF directamente en tu navegador sin instalaciones.
           Previsualización instantánea en vivo con KaTeX, soporte de hojas <strong className="text-slate-800 dark:text-zinc-200">A4, Carta y Oficio</strong>, y motor Tectonic para generar PDFs vectoriales con acabado de imprenta.
         </p>
 
@@ -294,6 +295,54 @@ export const LandingPage: React.FC<LandingPageProps> = ({
           </div>
         </div>
 
+        {/* FAQ Section for Users & SEO */}
+        <section aria-labelledby="faq-heading" className="mt-16">
+          <h2
+            id="faq-heading"
+            className="text-xl sm:text-2xl font-bold text-center text-slate-900 dark:text-white mb-8"
+          >
+            Preguntas frecuentes sobre NewTeX PDF
+          </h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <article className="p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 shadow-sm">
+              <h3 className="font-bold text-slate-900 dark:text-white text-sm sm:text-base mb-2">
+                ¿Cómo convertir código LaTeX (.tex) a PDF online?
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-600 dark:text-zinc-400 leading-relaxed">
+                Haz clic en <strong>Abrir Editor LaTeX</strong>, pega o escribe tu código LaTeX, revisa la vista previa en tiempo real con KaTeX y compila para descargar tu documento PDF con calidad vectorial.
+              </p>
+            </article>
+
+            <article className="p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 shadow-sm">
+              <h3 className="font-bold text-slate-900 dark:text-white text-sm sm:text-base mb-2">
+                ¿Es necesario instalar MiKTeX, TeX Live o crear cuenta?
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-600 dark:text-zinc-400 leading-relaxed">
+                No. NewTeX PDF es un compilador LaTeX online gratuito que funciona directamente en tu navegador sin registros ni instalaciones pesadas.
+              </p>
+            </article>
+
+            <article className="p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 shadow-sm">
+              <h3 className="font-bold text-slate-900 dark:text-white text-sm sm:text-base mb-2">
+                ¿Puedo exportar mi documento LaTeX a Word (.docx) o crear portadas?
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-600 dark:text-zinc-400 leading-relaxed">
+                Sí. Además de compilar a PDF, NewTeX PDF permite exportar tu documento a formato Microsoft Word (.docx) y generar portadas académicas en PDF listas para entregar.
+              </p>
+            </article>
+
+            <article className="p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 shadow-sm">
+              <h3 className="font-bold text-slate-900 dark:text-white text-sm sm:text-base mb-2">
+                ¿Qué formatos de hoja y tipografías soporta?
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-600 dark:text-zinc-400 leading-relaxed">
+                Soporta tamaño A4, Carta (Letter) y Oficio (Legal), así como tipografías académicas como Times New Roman, Arial, Latin Modern y Palatino en 10pt, 11pt o 12pt.
+              </p>
+            </article>
+          </div>
+        </section>
+
         {/* Bottom Banner */}
         <div className="mt-12 text-center p-8 rounded-2xl bg-gradient-to-r from-emerald-600 to-teal-700 text-white shadow-xl">
           <h3 className="text-xl sm:text-2xl font-bold mb-2">¿Listo para editar tu trabajo?</h3>
@@ -310,6 +359,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
           </Button>
         </div>
       </section>
+      </main>
 
       {/* Footer with Developer Credits and Social Links */}
       <footer className="mt-auto border-t border-slate-200 dark:border-zinc-800 py-8 px-4 sm:px-6 text-xs text-slate-500 dark:text-zinc-400 bg-white/50 dark:bg-zinc-950">
